@@ -1,0 +1,533 @@
+{
+  "company": {
+    "name": "EDMOND DE ROTHSCHILD (MONACO)",
+    "identity": {
+      "address": {
+        "building": "Les Terrasses",
+        "street": "2 Avenue de Monte-Carlo",
+        "postal_box": "BP 317",
+        "postal_code": "98006",
+        "city": "Monaco cedex"
+      },
+      "phone": "+377 93 10 47 47",
+      "fax": "+377 93 25 75 57",
+      "email": "bger@bger.mc",
+      "website": "www.edmond-de-rothschild.com",
+      "logo": "./logos/01771.gif"
+    },
+    "legal_information": {
+      "legal_form": "Société Anonyme Monégasque S.A.M.",
+      "share_capital": "13 900 000 €",
+      "creation_date": "1992",
+      "registration_number": "92S02760",
+      "naf_code": "6419Y",
+      "naf_description": "Activités de services financiers, hors assurance et fonds de pension / Autre intermédiation monétaire",
+      "employees": 212,
+      "turnover": null,
+      "export_turnover": null,
+      "vat_number": "FR28000027036"
+    },
+    "contacts": [
+      {
+        "number": 1,
+        "title": "M.",
+        "name": "OHRESSER Gérard",
+        "position": "Directeur Général",
+        "phone": null,
+        "mobile": null,
+        "email": null
+      },
+      {
+        "number": 2,
+        "title": "M.",
+        "name": "ROUSSEAU Geoffroy",
+        "position": "Directeur Général Délégué",
+        "phone": null,
+        "mobile": null,
+        "email": null
+      },
+      {
+        "number": 3,
+        "title": "M.",
+        "name": "MENNELLA Michael",
+        "position": "Directeur de la Banque Privée",
+        "phone": null,
+        "mobile": null,
+        "email": null
+      },
+      {
+        "number": 4,
+        "title": "M.",
+        "name": "LAUDE Bertrand",
+        "position": "Directeur des Opérations",
+        "phone": null,
+        "mobile": null,
+        "email": null
+      }
+    ],
+    "activities": {
+      "types": "Banque - Investissements internationaux. Gestion de Fortune",
+      "activity_zone": null,
+      "brands": null,
+      "import_countries": null,
+      "imported_products_services": null,
+      "export_countries": null,
+      "exported_products_services": null,
+      "foreign_subsidiaries": null,
+      "international_group": "Groupe Edmond de Rothschild",
+      "banks": null,
+      "professional_organizations": null,
+      "certifications": null,
+      "premises_area": "2419 m2"
+    },
+    "last_update": "14 octobre 2025"
+  },
+  "sectors": [
+    {
+      "name": "ACTIVITÉS FINANCIÈRES",
+      "categories": [
+        {
+          "code": "64",
+          "name": "Activités de services financiers, hors assurance et fonds de pension"
+        },
+        {
+          "code": "66",
+          "name": "Activités auxiliaires d'activités de services financiers et d'assurance"
+        },
+        {
+          "code": "82",
+          "name": "Activités de service de bureau, de soutien administratif et d'autre soutien aux entreprises"
+        }
+      ]
+    },
+    {
+      "name": "ASSURANCES",
+      "categories": [
+        {
+          "code": "65",
+          "name": "Assurance, réassurance et fonds de pension, à l'exclusion de la sécurité sociale obligatoire"
+        },
+        {
+          "code": "66",
+          "name": "Activités auxiliaires d'activités de services financiers et d'assurance"
+        }
+      ]
+    },
+    {
+      "name": "IMMOBILIER",
+      "categories": [
+        {
+          "code": "68",
+          "name": "Activités immobilières"
+        }
+      ]
+    },
+    {
+      "name": "BATIMENT CONSTRUCTION",
+      "categories": [
+        {
+          "code": "41",
+          "name": "Construction de bâtiments résidentiels et non résidentiels"
+        },
+        {
+          "code": "42",
+          "name": "Génie civil"
+        },
+        {
+          "code": "43",
+          "name": "Travaux de construction spécialisés"
+        },
+        {
+          "code": "71",
+          "name": "Activités d'architecture et d'ingénierie ; activités de contrôle et analyses techniques"
+        },
+        {
+          "code": "74",
+          "name": "Autres activités spécialisées, scientifiques et techniques"
+        },
+        {
+          "code": "81",
+          "name": "Activités de services pour les bâtiments et l'aménagement paysager"
+        }
+      ]
+    },
+    {
+      "name": "INDUSTRIE",
+      "categories": [
+        {
+          "code": "01",
+          "name": "Culture et production animale, chasse et services annexes"
+        },
+        {
+          "code": "02",
+          "name": "Sylviculture et exploitation forestière"
+        },
+        {
+          "code": "03",
+          "name": "Pêche et aquaculture"
+        },
+        {
+          "code": "05",
+          "name": "Extraction de houille et de lignite"
+        },
+        {
+          "code": "06",
+          "name": "Extraction d'hydrocarbures"
+        },
+        {
+          "code": "07",
+          "name": "Extraction de minerais métalliques"
+        },
+        {
+          "code": "08",
+          "name": "Autres industries extractives"
+        },
+        {
+          "code": "09",
+          "name": "Activités de soutien aux industries extractives"
+        },
+        {
+          "code": "10",
+          "name": "Industries alimentaires"
+        },
+        {
+          "code": "11",
+          "name": "Fabrication de boissons"
+        },
+        {
+          "code": "12",
+          "name": "Fabrication de produits à base de tabac"
+        },
+        {
+          "code": "13",
+          "name": "Fabrication de textiles"
+        },
+        {
+          "code": "14",
+          "name": "Industrie de l'habillement"
+        },
+        {
+          "code": "15",
+          "name": "Fabrication de cuir, d'articles en cuir et de produits similaires dans d'autres matières"
+        },
+        {
+          "code": "16",
+          "name": "Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles ; fabrication d'articles en vannerie et sparterie"
+        },
+        {
+          "code": "17",
+          "name": "Industrie du papier et du carton"
+        },
+        {
+          "code": "18",
+          "name": "Imprimerie et reproduction d'enregistrements"
+        },
+        {
+          "code": "19",
+          "name": "Cokéfaction et raffinage"
+        },
+        {
+          "code": "20",
+          "name": "Industrie chimique"
+        },
+        {
+          "code": "21",
+          "name": "Industrie pharmaceutique"
+        },
+        {
+          "code": "22",
+          "name": "Fabrication de produits en caoutchouc et en plastique"
+        },
+        {
+          "code": "23",
+          "name": "Fabrication d'autres produits minéraux non métalliques"
+        },
+        {
+          "code": "24",
+          "name": "Métallurgie"
+        },
+        {
+          "code": "25",
+          "name": "Fabrication de produits métalliques, à l'exception des machines et des équipements"
+        },
+        {
+          "code": "26",
+          "name": "Fabrication de produits informatiques, électroniques et optiques"
+        },
+        {
+          "code": "27",
+          "name": "Fabrication d'équipements électriques"
+        },
+        {
+          "code": "28",
+          "name": "Fabrication de machines et équipements n.c.a."
+        },
+        {
+          "code": "29",
+          "name": "Industrie automobile"
+        },
+        {
+          "code": "30",
+          "name": "Fabrication d'autres matériels de transport"
+        },
+        {
+          "code": "31",
+          "name": "Fabrication de meubles"
+        },
+        {
+          "code": "32",
+          "name": "Autres industries manufacturières"
+        },
+        {
+          "code": "33",
+          "name": "Réparation, entretien et installation de machines et d'équipements"
+        },
+        {
+          "code": "35",
+          "name": "Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné"
+        },
+        {
+          "code": "36",
+          "name": "Captage, traitement et distribution d'eau"
+        },
+        {
+          "code": "37",
+          "name": "Collecte et traitement des eaux usées"
+        },
+        {
+          "code": "38",
+          "name": "Collecte, valorisation et élimination des déchets"
+        },
+        {
+          "code": "39",
+          "name": "Activités de dépollution et autres activités de service de gestion des déchets"
+        }
+      ]
+    },
+    {
+      "name": "COMMERCE",
+      "categories": [
+        {
+          "code": "35",
+          "name": "Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné"
+        },
+        {
+          "code": "46",
+          "name": "Commerce de gros"
+        },
+        {
+          "code": "47",
+          "name": "Commerce de détail"
+        }
+      ]
+    },
+    {
+      "name": "TRANSPORT SHIPPING",
+      "categories": [
+        {
+          "code": "49",
+          "name": "Transports terrestres et transports par conduites"
+        },
+        {
+          "code": "50",
+          "name": "Transport par eau"
+        },
+        {
+          "code": "51",
+          "name": "Transports aériens"
+        },
+        {
+          "code": "52",
+          "name": "Entreposage et services auxiliaires des transports"
+        },
+        {
+          "code": "53",
+          "name": "Activités de poste et de courrier"
+        },
+        {
+          "code": "71",
+          "name": "Activités d'architecture et d'ingénierie ; activités de contrôle et analyses techniques"
+        },
+        {
+          "code": "77",
+          "name": "Activités de location et location-bail"
+        },
+        {
+          "code": "95",
+          "name": "Réparation et entretien d'ordinateurs, de biens personnels et domestiques et d'automobiles et motocycles"
+        }
+      ]
+    },
+    {
+      "name": "SERVICES COM MARKETING",
+      "categories": [
+        {
+          "code": "58",
+          "name": "Activités d'édition"
+        },
+        {
+          "code": "59",
+          "name": "Production de films cinématographiques, de vidéos et de programmes de télévision ; enregistrement sonore et édition musicale"
+        },
+        {
+          "code": "60",
+          "name": "Activités de programmation, de diffusion, d'agence de presse et autres activités de distribution de contenu"
+        },
+        {
+          "code": "61",
+          "name": "Télécommunications"
+        },
+        {
+          "code": "62",
+          "name": "Programmation, conseil et autres activités informatiques"
+        },
+        {
+          "code": "63",
+          "name": "Infrastructure informatique, traitement de données et autres activités de service d'information"
+        },
+        {
+          "code": "73",
+          "name": "Activités de publicité, d'études de marché et de relations publiques"
+        },
+        {
+          "code": "74",
+          "name": "Autres activités spécialisées, scientifiques et techniques"
+        }
+      ]
+    },
+    {
+      "name": "SERVICES AUX ENTREPRISES",
+      "categories": [
+        {
+          "code": "69",
+          "name": "Activités juridiques et comptables"
+        },
+        {
+          "code": "70",
+          "name": "Activités des sièges sociaux et conseil de gestion"
+        },
+        {
+          "code": "72",
+          "name": "Recherche et développement scientifique"
+        },
+        {
+          "code": "74",
+          "name": "Autres activités spécialisées, scientifiques et techniques"
+        },
+        {
+          "code": "77",
+          "name": "Activités de location et location-bail"
+        },
+        {
+          "code": "78",
+          "name": "Activités liées à l'emploi"
+        },
+        {
+          "code": "79",
+          "name": "Activités d'agence de voyage, de voyagiste, de service de réservation et de services connexes"
+        },
+        {
+          "code": "80",
+          "name": "Activités d'investigation et de sécurité"
+        },
+        {
+          "code": "82",
+          "name": "Activités de service de bureau, de soutien administratif et d'autre soutien aux entreprises"
+        },
+        {
+          "code": "95",
+          "name": "Réparation et entretien d'ordinateurs, de biens personnels et domestiques et d'automobiles et motocycles"
+        }
+      ]
+    },
+    {
+      "name": "LOISIRS AUTRES SERVICES",
+      "categories": [
+        {
+          "code": "55",
+          "name": "Hébergement"
+        },
+        {
+          "code": "56",
+          "name": "Activités de service de restauration"
+        },
+        {
+          "code": "75",
+          "name": "Activités vétérinaires"
+        },
+        {
+          "code": "77",
+          "name": "Activités de location et location-bail"
+        },
+        {
+          "code": "79",
+          "name": "Activités d'agence de voyage, de voyagiste, de service de réservation et de services connexes"
+        },
+        {
+          "code": "84",
+          "name": "Administration publique et défense ; sécurité sociale obligatoire"
+        },
+        {
+          "code": "85",
+          "name": "Enseignement"
+        },
+        {
+          "code": "86",
+          "name": "Activités pour la santé humaine"
+        },
+        {
+          "code": "87",
+          "name": "Activités de soins en établissement résidentiel"
+        },
+        {
+          "code": "88",
+          "name": "Activités d'action sociale sans hébergement"
+        },
+        {
+          "code": "90",
+          "name": "Activités de création artistique et de spectacle"
+        },
+        {
+          "code": "91",
+          "name": "Bibliothèques, archives, musées et autres activités culturelles"
+        },
+        {
+          "code": "92",
+          "name": "Activités de jeux d'argent et de paris"
+        },
+        {
+          "code": "93",
+          "name": "Activités sportives et activités récréatives et de loisirs"
+        },
+        {
+          "code": "94",
+          "name": "Activités des organisations associatives"
+        },
+        {
+          "code": "95",
+          "name": "Réparation et entretien d'ordinateurs, de biens personnels et domestiques et d'automobiles et motocycles"
+        },
+        {
+          "code": "96",
+          "name": "Activités de services aux personnes"
+        },
+        {
+          "code": "97",
+          "name": "Activités des ménages en tant qu'employeurs de personnel domestique"
+        },
+        {
+          "code": "98",
+          "name": "Activités indifférenciées des ménages en tant que producteurs de biens et services pour usage propre"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_file": "product_page.html",
+    "page_title": "EDMOND DE ROTHSCHILD (MONACO)",
+    "description": "EDMOND DE ROTHSCHILD (MONACO) : Téléphone 37793104747",
+    "keywords": "Banque - Investissements internationaux. Gestion de Fortune",
+    "language": "French",
+    "author": "ESBC Monaco"
+  }
+}
